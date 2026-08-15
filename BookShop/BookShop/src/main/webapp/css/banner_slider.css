@@ -1,0 +1,126 @@
+.banner-slider {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    overflow: hidden;
+    background: #f7f7f7;
+    margin: 0 auto;
+}
+
+/* 轮播内容容器 */
+.banner-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+/* 单个轮播项（和你原有结构完全一致） */
+.banner {
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* 内容居中版心 1200px */
+.banner .container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* 左侧文字区域 */
+.banner-left {
+    max-width: 700px;
+}
+
+/* 书名样式 */
+.banner .hdng {
+    font-size: 34px;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 18px 0;
+}
+.banner .hdng a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* 推荐语 */
+.banner p {
+    font-size: 18px;
+    color: #777;
+    margin: 0 0 35px 0;
+}
+
+/* 购买按钮（设计图橙色） */
+.banner .banner_a {
+    display: inline-block;
+    width: 160px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    background: #ff6f00;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.banner .banner_a:hover {
+    background: #f56700;
+}
+
+/* 右侧图书图片 */
+.banner-text img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    border-radius: 4px;
+}
+
+/* 左右切换箭头 */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    background: rgba(0,0,0,0.1);
+    color: #fff;
+    text-align: center;
+    line-height: 44px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    user-select: none;
+}
+.slider-arrow.prev { left: 25px; }
+.slider-arrow.next { right: 25px; }
+.slider-arrow:hover { background: rgba(0,0,0,0.25); }
+
+/* 底部指示器 */
+.slider-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+.slider-dots span {
+    width: 12px;
+    height: 12px;
+    background: #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.slider-dots span.active {
+    background: #ff6f00;
+}
